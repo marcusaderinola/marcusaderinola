@@ -1,0 +1,61 @@
+/* Reset */
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Segoe UI',sans-serif;line-height:1.6;transition:background .3s,color .3s}
+.container{width:90%;max-width:1100px;margin:auto}
+
+/* Header */
+header{background:#333;color:#fff;padding:1rem 0;position:sticky;top:0;z-index:100}
+.nav-container{display:flex;justify-content:space-between;align-items:center}
+.nav-links{list-style:none;display:flex;gap:15px}
+.nav-links li a{color:#fff;text-decoration:none;transition:color .3s}
+.nav-links li a:hover,.nav-links li a.active{color:#00adb5}
+#mode-toggle{background:none;border:none;font-size:1.2rem;cursor:pointer;color:#fff}
+
+/* Hero */
+.hero{display:flex;align-items:center;justify-content:center;min-height:80vh}
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:2rem}
+.hero-text h2{font-size:2.5rem;margin-bottom:10px}
+.hero-text p{margin-bottom:20px}
+.btn{background:#00adb5;color:#fff;padding:10px 20px;border-radius:5px;text-decoration:none;transition:.3s}
+.btn:hover{background:#007f84}
+.hero-image img{width:100%;max-width:300px;border-radius:50%;box-shadow:0 4px 10px rgba(0,0,0,.3)}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:2rem;padding:3rem 0}
+.about-image img{width:100%;max-width:280px;border-radius:50%;box-shadow:0 4px 10px rgba(0,0,0,.3)}
+.skill-list{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.skill-list li{background:#00adb5;color:#fff;padding:6px 12px;border-radius:20px}
+
+/* Projects */
+.project-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem;margin:2rem 0}
+.project-card{background:#fff;padding:1rem;border-radius:8px;box-shadow:0 4px 8px rgba(0,0,0,.1);transition:transform .3s}
+.project-card:hover{transform:translateY(-5px)}
+.project-card img{width:100%;border-radius:5px;margin-bottom:10px}
+
+/* Contact */
+form{display:flex;flex-direction:column;gap:10px}
+form input,form textarea{padding:12px;border:1px solid #ddd;border-radius:5px}
+form button{background:#00adb5;color:#fff;border:none;padding:12px;cursor:pointer;border-radius:5px}
+form button:hover{background:#007f84}
+
+/* Footer */
+footer{text-align:center;background:#333;color:#fff;padding:1rem 0;margin-top:20px}
+
+/* Animation */
+.fade-in{opacity:0;transform:translateY(20px);transition:opacity .8s ease-out,transform .8s ease-out}
+.fade-in.visible{opacity:1;transform:translateY(0)}
+
+/* Dark Mode */
+body.dark{background:#121212;color:#eee}
+body.dark header{background:#1f1f1f}
+body.dark .project-card{background:#222}
+body.dark form input,body.dark form textarea{background:#1f1f1f;color:#eee;border:1px solid #444}
+body.dark .skill-list li{background:#393e46}
+body.dark #mode-toggle{color:#00adb5}
+
+/* Responsive */
+@media(max-width:768px){
+  .hero-grid,.about-grid{grid-template-columns:1fr;text-align:center}
+  .hero-image img,.about-image img{margin:auto}
+  .nav-links{flex-direction:column;gap:10px}
+}
